@@ -1,0 +1,6 @@
+{
+  "name": "Yasir Editor",
+  "description": "AI video and photo prompt maker with frame analysis, Google Flow prompt generation, face reference guidance, Urdu/English support, and prompt history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
